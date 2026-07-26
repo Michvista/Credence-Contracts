@@ -91,6 +91,7 @@ enum DataKey {
     BondToIdentity(Address),
     RegisteredIdentities,
     AllowNonInterface(Address),
+    BondCodeHash,
 }
 
 /// Maximum number of identities that can be returned in a single page
